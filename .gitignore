@@ -10,5 +10,5 @@ __pycache__/
 # kept on this machine only
 huggingface/
 report/
-notebooks/with_photos/
+Final_project.pdf
 env.local.sh

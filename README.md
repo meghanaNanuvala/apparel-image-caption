@@ -171,8 +171,6 @@ python scripts/caption.py path/to/photo.jpg
 ```
 
 To re-run a notebook: `jupyter nbconvert --to notebook --execute --inplace notebooks/02_results.ipynb`.
-In this repository the notebook outputs that show H&M product photos have been cleared; the
-charts and tables are kept. Re-running a notebook brings the photos back.
 
 ### The demo and the published model
 
