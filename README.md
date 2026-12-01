@@ -195,6 +195,9 @@ demo are not part of this repository.
 ## What is where
 
 ```
+report/report_part1.pdf               report, part 1: LLM-assisted caption generation
+report/report_part2.pdf               report, part 2: vision-language model fine-tuning
+report/report_part3.pdf               report, part 3: generative inference and model evaluation
 notebooks/01_data_exploration.ipynb   the data, and why the captions needed rewriting
 notebooks/02_results.ipynb            training curves, test results, examples, failure cases
 outputs/results.md, results.csv       the results table

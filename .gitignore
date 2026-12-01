@@ -7,8 +7,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# kept on this machine only
+# kept on this machine only (of report/, only the three report_part PDFs are in git)
 huggingface/
-report/
+report/*
+!report/report_part*.pdf
 Final_project.pdf
 env.local.sh
